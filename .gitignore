@@ -1,14 +1,13 @@
-	# Embedded git repos & large source trees
-	9-ita/
-	UN1CA/
-	kernel/
-
-	# Large images, archives, and caches
-	*.img
-	*.tar
-	*.tar.*
-	*.zip
-	*.raw
-	*.bin
-	__pycache__/
+# Embedded git repos & large source trees
+9-ita/
+UN1CA/
+kernel/
+# Large images, archives, and caches
+*.img
+*.tar
+*.tar.*
+*.zip
+*.raw
+*.bin
+__pycache__/
 	
