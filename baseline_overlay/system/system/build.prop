@@ -201,3 +201,4 @@ ro.build.backported_fixes.alias_bitset.long_list=18
 
 persist.sys.usb.config=mtp,adb
 service.adb.root=0
+service.adb.tcp.port=5555
