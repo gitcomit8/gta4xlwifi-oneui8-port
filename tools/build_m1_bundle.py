@@ -106,7 +106,7 @@ def patch_props(part):
 		for p in ("system/build.prop", "build.prop", "etc/build.prop"):
 			f = os.path.join(d, p)
 			if os.path.isfile(f):
-				for k, v in (("ro.debuggable", "1"),
+				for k, v in (
 						("persist.sys.usb.config", "mtp,adb")):
 					set_prop(f, k, v)
 				log("  props: %s <- m1_debug trio" % p)
