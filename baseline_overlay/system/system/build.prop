@@ -107,7 +107,6 @@ security.perf_harden=1
 ro.allow.mock.location=0
 dalvik.vm.lockprof.threshold=500
 ro.binary.type=user
-ro.debuggable=1
 net.bt.name=Android
 ro.build.selinux=1
 ro.force.debuggable=0
