@@ -107,7 +107,7 @@ def patch_props(part):
 			f = os.path.join(d, p)
 			if os.path.isfile(f):
 				for k, v in (
-						("persist.sys.usb.config", "mtp,adb")):
+						("persist.sys.usb.config", "mtp,adb"),):
 					set_prop(f, k, v)
 				log("  props: %s <- m1_debug trio" % p)
 	elif part == "vendor":
